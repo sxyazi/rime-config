@@ -1,7 +1,6 @@
 patch:
   schema_list:
     - schema: luna # 朙月拼音
-    - schema: flypy # 小鹤双拼
 
   menu/page_size: 6 # 候选词个数
 
@@ -10,9 +9,10 @@ patch:
 
   # 匹配 patterns 时，原样输出
   recognizer/patterns:
-    url1: "^(https?|ftp|file):.*$"
+    url1: "^(https?|ftp|file|mailto):.*$"
     url2: '^([a-z]+\.)+([a-z]+)?$'
     email: "^[A-Za-z][-_.0-9A-Za-z]*@.*$"
+    underscore: "^[A-Za-z]+_.*$"
     uppercase: "[A-Z][-_+.'0-9A-Za-z]*$"
 
   key_binder/bindings:

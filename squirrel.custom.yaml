@@ -3,40 +3,26 @@ patch:
 
   # 浅色主题
   style/color_scheme: mac_light
-  #style/color_scheme: mac_green
-  #style/color_scheme: mac_orange
-  #style/color_scheme: mac_blue
-  #style/color_scheme: win10
-  #style/color_scheme: apathy
-  #style/color_scheme: google
-  #style/color_scheme: milan
-  #style/color_scheme: ink
-  #style/color_scheme: nord_light
 
   # 深色主题
   style/color_scheme_dark: mac_dark
-  # style/color_scheme_dark: psionics
-  # style/color_scheme_dark: solarized_rock
-  # style/color_scheme_dark: solarized_dark
-  # style/color_scheme_dark: purity
-  # style/color_scheme_dark: starcraft
-  # style/color_scheme_dark: nord_dark
 
   style/candidate_list_layout: linear
+  style/show_paging: true
   style/candidate_format: "[label] [candidate] [comment] "
   style/font_point: 16
   style/line_spacing: 10
+  style/corner_radius: 5 # 窗口圆角
+  style/hilited_corner_radius: 5 # 高亮圆角
+  style/border_height: 4 # 窗口上下高度，大于圆角半径才生效
+  style/border_width: 4 # 窗口左右宽度，大于圆角半径才生效
+  style/font_face: "PingFangSC-Regular" # 候选词字体
+  style/label_font_point: 13 # 候选编号大小
 
   # 皮肤主题
   preset_color_schemes:
     mac_light:
       name: Mac浅色
-      corner_radius: 5 # 窗口圆角
-      hilited_corner_radius: 5 # 高亮圆角
-      border_height: 4 # 窗口上下高度，大于圆角半径才生效
-      border_width: 4 # 窗口左右宽度，大于圆角半径才生效
-      font_face: "PingFangSC-Regular" # 候选词字体
-      label_font_point: 13 # 候选编号大小
       text_color: 0x424242 # 拼音行文字颜色
       back_color: 0xFFFFFF # 候选条背景色
       border_color: 0xFFFFFF # 边框色
@@ -51,12 +37,6 @@ patch:
 
     mac_dark:
       name: Mac深色
-      corner_radius: 5 # 窗口圆角
-      hilited_corner_radius: 5 # 高亮圆角
-      border_height: 4 # 窗口上下高度，大于圆角半径才生效
-      border_width: 4 # 窗口左右宽度，大于圆角半径才生效
-      font_face: "PingFangSC-Regular" # 候选词字体
-      label_font_point: 13 # 候选编号大小
       text_color: 0x424242 # 拼音行文字颜色
       back_color: 0x252a2e # 候选条背景色
       border_color: 0x050505 # 边框色
@@ -69,273 +49,17 @@ patch:
       hilited_candidate_label_color: 0xFFFFFF # 第一候选项编号颜色
       hilited_comment_text_color: 0x999999 # 注解文字高亮
 
-    mac_green:
-      name: Mac绿
-      corner_radius: 5 # 窗口圆角
-      hilited_corner_radius: 5 # 高亮圆角
-      border_height: 4 # 窗口上下高度，大于圆角半径才生效
-      border_width: 4 # 窗口左右宽度，大于圆角半径才生效
-      font_face: "PingFangSC-Regular" # 候选词字体
-      label_font_point: 13 # 候选编号大小
-      text_color: 0x424242 # 拼音行文字颜色
-      back_color: 0xFFFFFF # 候选条背景色
-      border_color: 0xFFFFFF # 边框色
-      label_color: 0x999999 # 预选栏编号颜色
-      candidate_text_color: 0x3c3c3c # 预选项文字颜色
-      comment_text_color: 0x999999 # 拼音等提示文字颜色
-      hilited_text_color: 0x999999 # 高亮拼音 (需要开启内嵌编码)
-      hilited_candidate_back_color: 0x32A14C # 第一候选项背景色
-      hilited_candidate_text_color: 0xFFFFFF # 第一候选项文字颜色
-      hilited_candidate_label_color: 0xFFFFFF # 第一候选项编号颜色
-      hilited_comment_text_color: 0x999999 # 注解文字高亮
-
-    mac_orange:
-      name: Mac橙
-      corner_radius: 5 # 窗口圆角
-      hilited_corner_radius: 5 # 高亮圆角
-      border_height: 4 # 窗口上下高度，大于圆角半径才生效
-      border_width: 4 # 窗口左右宽度，大于圆角半径才生效
-      font_face: "PingFangSC-Regular" # 候选词字体
-      label_font_point: 13 # 候选编号大小
-      text_color: 0x424242 # 拼音行文字颜色
-      back_color: 0xFFFFFF # 候选条背景色
-      border_color: 0xFFFFFF # 边框色
-      label_color: 0x999999 # 预选栏编号颜色
-      candidate_text_color: 0x3c3c3c # 预选项文字颜色
-      comment_text_color: 0x999999 # 拼音等提示文字颜色
-      hilited_text_color: 0x999999 # 高亮拼音 (需要开启内嵌编码)
-      hilited_candidate_back_color: 0x0E6BD8 # 第一候选项背景色
-      hilited_candidate_text_color: 0xFFFFFF # 第一候选项文字颜色
-      hilited_candidate_label_color: 0xFFFFFF # 第一候选项编号颜色
-      hilited_comment_text_color: 0x999999 # 注解文字高亮
-
-    mac_blue:
-      name: Mac浅蓝
-      candidate_list_layout: stacked
-      corner_radius: 5 # 窗口圆角
-      font_face: "PingFangSC-Regular" # 候选词字体
-      label_font_point: 13 # 候选编号大小
-      text_color: 0x424242 # 拼音行文字颜色
-      back_color: 0xFFFFFF # 候选条背景色
-      border_color: 0xFFFFFF # 边框色
-      label_color: 0x999999 # 预选栏编号颜色
-      candidate_text_color: 0x3c3c3c # 预选项文字颜色
-      comment_text_color: 0x999999 # 拼音等提示文字颜色
-      hilited_text_color: 0x999999 # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0xF8AA4D # 第一候选项背景背景色
-      hilited_candidate_text_color: 0xFFFFFF # 第一候选项文字颜色
-      hilited_candidate_label_color: 0xFFFFFF # 第一候选项编号颜色
-      hilited_comment_text_color: 0x999999 # 注解文字高亮
-
-    psionics:
-      name: 幽能
-      corner_radius: 5 # 窗口圆角
-      label_font_point: 14 # 候选编号大小
-      font_face: "PingFangSC-Regular,HanaMinB" # 候选词字体
-      text_color: 0xc2c2c2 # 拼音行文字颜色
-      back_color: 0x444444 # 候选条背景色，24位色值，16进制，BGR顺序
-      candidate_text_color: 0xeeeeee # 预选项文字颜色
-      hilited_candidate_back_color: 0xd4bc00 # 候选文字背景色
-      comment_text_color: 0x808080 # 拼音等提示文字颜色
-      hilited_text_color: 0xeeeeee # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0x444444 # 第一候选项背景背景色
-      hilited_candidate_label_color: 0xfafafa # 第一候选项编号颜色
-      hilited_candidate_text_color: 0xfafafa # 第一候选项文字颜色
-      hilited_comment_text_color: 0x444444 # 注解文字高亮
-
-    win10:
-      candidate_format: "[label] [candidate] [comment]  "
-      font_point: 17 # 候选文字大小
-      label_font_point: 16 # 候选编号大小
-      corner_radius: 0 # 候选条圆角
-      border_width: 6 # 窗口左右宽度
-      border_height: 6 # 窗口左右高度
-      spacing: 10 # 间距
-      candidate_text_color: 0x000000 # 预选项文字颜色
-      comment_text_color: 0x888888 # 拼音等提示文字颜色
-      text_color: 0x000000 # 拼音行文字颜色
-      back_color: 0xffffff # 候选条背景色，24位色值，16进制，BGR顺序
-      hilited_text_color: 0x000000 # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0xffffff # 第一候选项背景背景色
-      hilited_candidate_text_color: 0xffffff # 第一候选项文字颜色
-      hilited_candidate_back_color: 0xcc8f29 # 候选文字背景色
-      hilited_comment_text_color: 0xffffff # 注解文字高亮
-      label_color: 0x888888 # 预选栏编号颜色
-
-    solarized_rock:
-      name: 日光石
-      corner_radius: 6 # 窗口圆角
-      label_font_point: 15 # 候选编号大小
-      font_face: "PingFangSC-Regular,HanaMinB" # 候选词字体
-      text_color: 0x8236d3 # 拼音行文字颜色
-      back_color: 0x362b00 # 候选条背景色，24位色值，16进制，BGR顺序
-      candidate_text_color: 0x969483 # 预选项文字颜色
-      comment_text_color: 0xc098a12a # 拼音等提示文字颜色
-      hilited_text_color: 0x98a12a # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0x444444 # 第一候选项背景背景色
-      hilited_candidate_label_color: 0xfafafa # 第一候选项编号颜色
-      hilited_candidate_back_color: 0x8236d3 # 候选文字背景色
-      hilited_candidate_text_color: 0xffffff # 第一候选项文字颜色
-      hilited_comment_text_color: 0x362b00 # 注解文字高亮
-
-    solarized_dark:
-      name: 夜光石
-      corner_radius: 6 # 窗口圆角
-      label_font_point: 15 # 候选编号大小
-      font_face: "PingFangSC-Regular,HanaMinB" # 候选词字体
-      text_color: 0xA1A095 # 拼音行文字颜色
-      border_color: 0xf02A1F00 # 边框颜色
-      label_color: 0xCC8947 # 预选栏编号颜色
-      back_color: 0xf0352A0A # 候选条背景色，24位色值，16进制，BGR顺序
-      candidate_text_color: 0x989F52 # 预选项文字颜色
-      comment_text_color: 0x289989 # 拼音等提示文字颜色
-      hilited_text_color: 0x2C8BAE # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0x444444 # 第一候选项背景背景色
-      hilited_candidate_label_color: 0x2566C6 # 第一候选项编号颜色
-      hilited_candidate_back_color: 0xD7E8ED # 候选文字背景色
-      hilited_candidate_text_color: 0x3942CB # 第一候选项文字颜色
-      hilited_comment_text_color: 0x8144C2 # 注解文字高亮
-
-    apathy:
-      name: 冷漠
-      back_color: 0xFFFFFF # 候选条背景色，24位色值，16进制，BGR顺序
-      border_height: 0 # 窗口上下高度，大于圆角半径才生效
-      border_width: 8 # 窗口左右宽度
-      candidate_format: "[label] [candidate] [comment] "
-      comment_text_color: 0x999999 # 拼音等提示文字颜色
-      corner_radius: 5 # 窗口圆角
-      font_point: 17 # 候选文字大小
-      hilited_candidate_back_color: 0xFFF0E4 # 候选文字背景色
-      hilited_candidate_text_color: 0xEE6E00 # 第一候选项文字颜色
-      label_font_point: 12 # 候选编号大小
-      text_color: 0x424242 # 拼音行文字颜色
-
-    google:
-      name: 谷歌
-      label_font_point: 15 # 候选编号大小
-      corner_radius: 6 # 窗口圆角
-      text_color: 0x666666 # 拼音行文字颜色
-      candidate_text_color: 0x000000 # 预选项文字颜色
-      back_color: 0xFFFFFF # 候选条背景色
-      border_color: 0xE2E2E2 # 边框
-      hilited_text_color: 0x000000 # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0xFFFFFF # 第一候选项背景背景色
-      hilited_candidate_text_color: 0xffffff # 第一候选项文字颜色
-      hilited_candidate_back_color: 0xCE7539 # 候选文字背景色
-      comment_text_color: 0x6D6D6D # 拼音等提示文字颜色
-      hilited_comment_text_color: 0xEBC6B0 # 注解文字高亮
-      hilited_candidate_label_color: 0xfafafa # 第一候选项编号颜色
-
-    milan:
-      name: 米兰
-      candidate_list_layout: stacked
-      label_font_point: 14 # 候选编号大小
-      border_height: 4 # 窗口上下高度，大于圆角半径才生效
-      border_width: 4 # 窗口左右宽度，大于圆角半径才生效
-      corner_radius: 5 # 窗口圆角
-      back_color: 0xFFFFFF # 候选条背景色
-      comment_text_color: 0x999999 # 拼音等提示文字颜色
-      hilited_candidate_back_color: 0xF5803B # 候选文字背景色
-      hilited_candidate_text_color: 0xFFFFFF # 第一候选项文字颜色
-      text_color: 0x424242 # 拼音行文字颜色
-
-    ink:
-      name: 墨池
-      label_font_point: 14 # 候选编号大小
-      corner_radius: 5 # 窗口圆角
-      text_color: 0x5a5a5a # 拼音等提示文字颜色
-      back_color: 0xeeffffff # 候选条背景色
-      candidate_text_color: 0x000000 # 第一候选项文字颜色
-      hilited_text_color: 0x000000 # 高亮拼音 (需要开启内嵌编码)
-      hilited_candidate_text_color: 0xffffff # 第一候选项文字颜色
-      hilited_candidate_back_color: 0xcc000000 # 候选文字背景色
-      comment_text_color: 0x5a5a5a # 拼音等提示文字颜色
-      hilited_comment_text_color: 0x808080 # 注解文字高亮
-
-    purity:
-      name: 纯洁
-      label_font_point: 14 # 候选编号大小
-      corner_radius: 5 # 窗口圆角
-      text_color: 0xc2c2c2 # 拼音等提示文字颜色
-      back_color: 0x444444 # 候选条背景色
-      candidate_text_color: 0xeeeeee # 第一候选项文字颜色
-      hilited_text_color: 0xeeeeee # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0x444444 # 第一候选项背景背景色
-      hilited_candidate_text_color: 0x000000 # 第一候选项文字颜色
-      hilited_candidate_back_color: 0xfafafa # 候选文字背景色
-      comment_text_color: 0x808080 # 拼音等提示文字颜色
-
-    starcraft:
-      name: 星际争霸
-      label_font_point: 14 # 候选编号大小
-      corner_radius: 5 # 窗口圆角
-      text_color: 0xccaa88 # 拼音等提示文字颜色
-      candidate_text_color: 0x30bb55 # 第一候选项文字颜色
-      back_color: 0xee000000 # 候选条背景色
-      border_color: 0x1010a0 # 边框色
-      hilited_text_color: 0xfecb96 # 高亮拼音 (需要开启内嵌编码)
-      hilited_back_color: 0x000000 # 第一候选项背景背景色
-      hilited_candidate_text_color: 0x70ffaf # 第一候选项文字颜色
-      hilited_candidate_back_color: 0x000000 # 候选文字背景色
-      comment_text_color: 0x1010d0 # 拼音等提示文字颜色
-      hilited_comment_text_color: 0x1010f0 # 注解文字高亮
-
-    nord_light:
-      name: 北方浅色
-      label_font_point: 14 # 候选编号大小
-      corner_radius: 5 # 窗口圆角
-      back_color: 0xF4EFEC # 候选条背景色
-      border_color: 0xF4EFEC # 边框色
-      candidate_text_color: 0xC1A181 # 第一候选项文字颜色
-      comment_text_color: 0xD0C088 # 拼音等提示文字颜色
-      hilited_back_color: 0xF0E9E5 # 第一候选项背景背景色
-      hilited_candidate_back_color: 0xE9DED8 # 候选文字背景色
-      hilited_candidate_text_color: 0xAC815E # 第一候选项文字颜色
-      hilited_text_color: 0xAD8EB4 # 高亮拼音 (需要开启内嵌编码)
-      text_color: 0x7087D0 # 拼音等提示文字颜色
-
-    nord_dark:
-      name: 北方深色
-      label_font_point: 14 # 候选编号大小
-      corner_radius: 5 # 窗口圆角
-      back_color: 0x473A33 # 候选条背景色
-      border_color: 0x473A33 # 边框色
-      candidate_text_color: 0xF5D887 # 第一候选项文字颜色
-      comment_text_color: 0xE6B687 # 拼音等提示文字颜色
-      hilited_back_color: 0x473A33 # 第一候选项背景背景色
-      hilited_candidate_back_color: 0x5D4C43 # 候选文字背景色
-      hilited_candidate_text_color: 0xC0E077 # 第一候选项文字颜色
-      hilited_text_color: 0x6EC8F5 # 高亮拼音 (需要开启内嵌编码)
-      text_color: 0x78E8F0 # 拼音等提示文字颜色
-
   # 特定App默认中/英文输入
   app_options:
-    com.apple.Spotlight: # Spotlight
-      ascii_mode: true
-    com.apple.Terminal: # Terminal
-      ascii_mode: true
-    com.runningwithcrayons.Alfred: # Alfred
-      ascii_mode: true
-    com.raycast.macos: # Raycast
-      ascii_mode: true
-    net.kovidgoyal.kitty: # kitty
-      ascii_mode: true
-      vim_mode: true
-    com.microsoft.VSCode: # Visual Studio Code
-      ascii_mode: true
-    com.jetbrains.intellij: # IntelliJ IDEA
-      ascii_mode: true
-      vim_mode: true
-    com.jetbrains.datagrip: # DataGrip
-      ascii_mode: true
-    com.jetbrains.goland: # GoLand
-      ascii_mode: true
-      vim_mode: true
-    com.jetbrains.WebStorm: # WebStorm
-      ascii_mode: true
-      vim_mode: true
-    com.jetbrains.CLion: # CLion
-      ascii_mode: true
-      vim_mode: true
-    com.apple.dt.Xcode: # Xcode
-      ascii_mode: true
+    com.apple.Spotlight: { ascii_mode: true } # Spotlight
+    com.apple.Terminal: { ascii_mode: true } # Terminal
+    com.runningwithcrayons.Alfred: { ascii_mode: true } # Alfred
+    com.raycast.macos: { ascii_mode: true } # Raycast
+    net.kovidgoyal.kitty: { ascii_mode: true, vim_mode: true } # kitty
+    com.microsoft.VSCode: { ascii_mode: true } # Visual Studio Code
+    com.jetbrains.intellij: { ascii_mode: true, vim_mode: true } # IntelliJ IDEA
+    com.jetbrains.datagrip: { ascii_mode: true } # DataGrip
+    com.jetbrains.goland: { ascii_mode: true, vim_mode: true } # GoLand
+    com.jetbrains.WebStorm: { ascii_mode: true, vim_mode: true } # WebStorm
+    com.jetbrains.CLion: { ascii_mode: true, vim_mode: true } # CLion
+    com.apple.dt.Xcode: { ascii_mode: true } # Xcode

@@ -4,3 +4,8 @@ build
 *.userdb
 user.yaml
 installation.yaml
+/wanxiang-lts-zh-hans.gram
+/context_memory.tsv
+/context_memory.tsv.tmp
+/language_preferences.tsv
+/language_preferences.tsv.tmp

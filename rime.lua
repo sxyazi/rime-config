@@ -8,31 +8,6 @@ function date_translator(input, seg)
 		--- Candidate(type, start, end, text, comment)
 		yield(Candidate("time", seg.start, seg._end, os.date("%H:%M"), ""))
 		yield(Candidate("time", seg.start, seg._end, os.date("%H:%M:%S"), ""))
-	elseif input == "xq" then
-		local weekdays = { "日", "一", "二", "三", "四", "五", "六" }
-		local weekday = weekdays[os.date("%w") + 1]
-		yield(Candidate("week", seg.start, seg._end, "周" .. weekday, ""))
-		yield(Candidate("week", seg.start, seg._end, "星期" .. weekday, ""))
-	end
-end
-
--- shang 上 商：当 [拼音=英文] 时将中文前移
-function cn_first(input, env)
-	local i = 0
-	local rest = {}
-	local typ = env.engine.context.input
-
-	for cand in input:iter() do
-		if i < 2 and cand.text ~= typ and cand.preedit == typ then
-			yield(cand)
-			i = i + 1
-		else
-			rest[#rest + 1] = cand
-		end
-	end
-
-	for _, cand in ipairs(rest) do
-		yield(cand)
 	end
 end
 

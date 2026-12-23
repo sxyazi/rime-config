@@ -8,6 +8,8 @@ name: easy_en
 version: "0.2"
 sort: by_weight
 use_preset_vocabulary: false
+import_tables:
+  - easy_en_local
 ...
 
 Alook	alook
@@ -22,7 +24,6 @@ App Store	appstore
 Apple ID	appleid
 BetterZip	betterzip
 bilibili	bilibili
-bytes	bytes	16400000
 CarPlay	carplay
 CleanMyMac	cleanmymac
 CheatSheet	cheatsheet
@@ -47,6 +48,10 @@ HTML	html
 html	html
 hi	hi
 iCloud	icloud
+iOS	ios
+ios	ios
+IP	ip
+ip	ip
 IPTV	iptv
 IPv4	ipv
 IPv6	ipv
@@ -76,7 +81,6 @@ TestFlight	testflight
 Telegram	telegram
 Things	things
 tab	tab
-timestamp	timestamp	361000000
 Touch ID	touchid
 Tumblr	tumblr
 Twitter	twitter
@@ -84,6 +88,7 @@ Typora	typora
 true	true
 Uber	uber
 uBlock	ublock
+UI	ui
 Ulysses	ulysses
 USA	usa
 USB	usb
@@ -7678,6 +7683,7 @@ bantu	bantu	869000
 bantustan	bantustan	49300
 banville	banville	257000
 banyalla	banyalla	386
+banyan	banyan	741000
 banzai	banzai	1060000
 baobab	baobab	1150000
 baoding	baoding	107000
@@ -12414,6 +12420,7 @@ cahuilla	cahuilla	85900
 caiaphas	caiaphas	91600
 caid	caid	271000
 caiman	caiman	774000
+cain	cain	3270000
 caine	caine	1650000
 caingang	caingang	654
 cainite	cainite	9160
@@ -14479,6 +14486,7 @@ chanukah	chanukah	853000
 chanute	chanute	259000
 chany	chany	52700
 chaochow	chaochow	4950
+chaos	chaos	19100000
 chaotic	chaotic	5530000
 chaozhou	chaozhou	184000
 chap	chap	5080000
@@ -17545,6 +17553,7 @@ congeneric	congeneric	51800
 congenetic	congenetic	349
 congenial	congenial	671000
 congenital	congenital	4010000
+conger	conger	813000
 congeries	congeries	45000
 congest	congest	84000
 congestion	congestion	7460000
@@ -22675,6 +22684,7 @@ dingle	dingle	703000
 dingleberry	dingleberry	30400
 dingo	dingo	636000
 dingus	dingus	126000
+dingy	dingy	615000
 dinitrobenzene	dinitrobenzene	57200
 dinitrophenol	dinitrophenol	101000
 dink	dink	955000
@@ -31306,6 +31316,7 @@ gail	gail	9010000
 gaillard	gaillard	610000
 gaillardia	gaillardia	81700
 gaily	gaily	426000
+gain	gain	87900000
 gainer	gainer	680000
 gaines	gaines	1780000
 gainesville	gainesville	6210000
@@ -34643,6 +34654,7 @@ hanoi	hanoi	6730000
 hanotaux	hanotaux	10500
 hanover	hanover	6760000
 hanoverian	hanoverian	148000
+hans	hans	23800000
 hansa	hansa	823000
 hansard	hansard	1400000
 hansberry	hansberry	110000
@@ -41968,6 +41980,7 @@ jinmen	jinmen	14700
 jinn	jinn	765000
 jinnah	jinnah	276000
 jinrikisha	jinrikisha	7250
+jinx	jinx	850000
 jinzhou	jinzhou	118000
 jipijapa	jipijapa	24400
 jird	jird	13800
@@ -44911,6 +44924,7 @@ leisurely	leisurely	2070000
 leisurewear	leisurewear	304000
 leith	leith	710000
 leitmotif	leitmotif	114000
+leix	leix	38100
 leizhou	leizhou	10300
 lejeune	lejeune	619000
 lekvar	lekvar	53200
@@ -45438,6 +45452,7 @@ ligurian	ligurian	160000
 ligustrum	ligustrum	181000
 likable	likable	591000
 likasi	likasi	17300
+like	like	662000000
 likeable	likeable	655000
 likelihood	likelihood	17500000
 likely	likely	135000000
@@ -45629,6 +45644,7 @@ linocut	linocut	63600
 linoleic	linoleic	711000
 linoleum	linoleum	762000
 linotype	linotype	783000
+lins	lins	689000
 linsang	linsang	5950
 linseed	linseed	716000
 linsey	linsey	605000
@@ -66464,6 +66480,7 @@ pinwork	pinwork	1060
 pinworm	pinworm	74300
 pinxit	pinxit	18900
 pinxter	pinxter	5830
+piny	piny	88800
 pinyon	pinyon	177000
 pinza	pinza	302000
 piolet	piolet	146000
@@ -81116,6 +81133,7 @@ sharpshooter	sharpshooter	502000
 sharpy	sharpy	30800
 sharra	sharra	30000
 sharrie	sharrie	29200
+shashi	shashi	327000
 shashlik	shashlik	24500
 shasta	shasta	1770000
 shastra	shastra	218000
@@ -81636,6 +81654,7 @@ shuffler	shuffler	202000
 shuffling	shuffling	1310000
 shufu	shufu	66400
 shuha	shuha	7030
+shul	shul	268000
 shulamite	shulamite	23100
 shultz	shultz	658000
 shulwar	shulwar	108
@@ -91517,11 +91536,13 @@ toneme	toneme	729
 toner	toner	4770000
 tonetics	tonetics	2760
 tonette	tonette	23800
+tong	tong	3130000
 tonga	tonga	19200000
 tongan	tongan	363000
 tonghua	tonghua	62800
 tongking	tongking	6570
 tongman	tongman	2010
+tongs	tongs	703000
 tongshan	tongshan	5710
 tongue	tongue	13200000
 tonguefish	tonguefish	4700
@@ -106604,6 +106625,7 @@ wandsworth	wandsworth	705000
 wane	wane	696000
 waney	waney	9080
 wangchuk	wangchuk	38500
+wangle	wangle	54000
 wanhsien	wanhsien	378
 wanigan	wanigan	3970
 wanion	wanion	1420
@@ -107069,6 +107091,7 @@ wendy	wendy	15300000
 wenny	wenny	71600
 wenonah	wenonah	209000
 wensleydale	wensleydale	108000
+went	went	79700000
 wentletrap	wentletrap	3740
 wentworth	wentworth	2090000
 wenzel	wenzel	987000
@@ -108221,6 +108244,8 @@ wurtzite	wurtzite	65500
 wuss	wuss	333000
 wuther	wuther	617
 wutsin	wutsin	200
+wuxi	wuxi	992000
+wuxian	wuxian	46300
 wwii	wwii	6410000
 wyandot	wyandot	212000
 wyandotte	wyandotte	757000
@@ -108667,6 +108692,7 @@ yukata	yukata	128000
 yukawa	yukawa	401000
 yukky	yukky	115000
 yukon	yukon	12800000
+yulan	yulan	82400
 yule	yule	748000
 yuletide	yuletide	335000
 yuma	yuma	1680000
@@ -108838,6 +108864,7 @@ zhangjiakou	zhangjiakou	36900
 zhangzhou	zhangzhou	81300
 zhdanov	zhdanov	76600
 zhejiang	zhejiang	1620000
+zhengzhou	zhengzhou	512000
 zhenjiang	zhenjiang	177000
 zhifu	zhifu	15200
 zhitomir	zhitomir	104000
