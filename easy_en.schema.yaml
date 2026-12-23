@@ -47,7 +47,6 @@ speller:
 
 translator:
   dictionary: easy_en
-  spelling_hints: 8
 
 key_binder:
   import_preset: default

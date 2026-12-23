@@ -4,16 +4,15 @@ function date_translator(input, seg)
 		yield(Candidate("date", seg.start, seg._end, os.date("%Y-%m-%d"), ""))
 		yield(Candidate("date", seg.start, seg._end, os.date("%Y/%m/%d"), ""))
 		yield(Candidate("date", seg.start, seg._end, os.date("%m-%d"), ""))
-	end
-	if input == "sj" then
+	elseif input == "sj" then
 		--- Candidate(type, start, end, text, comment)
 		yield(Candidate("time", seg.start, seg._end, os.date("%H:%M"), ""))
 		yield(Candidate("time", seg.start, seg._end, os.date("%H:%M:%S"), ""))
-	end
-	if input == "xq" then
-		local weakTab = { "日", "一", "二", "三", "四", "五", "六" }
-		yield(Candidate("week", seg.start, seg._end, "周" .. weakTab[tonumber(os.date("%w") + 1)], ""))
-		yield(Candidate("week", seg.start, seg._end, "星期" .. weakTab[tonumber(os.date("%w") + 1)], ""))
+	elseif input == "xq" then
+		local weekdays = { "日", "一", "二", "三", "四", "五", "六" }
+		local weekday = weekdays[os.date("%w") + 1]
+		yield(Candidate("week", seg.start, seg._end, "周" .. weekday, ""))
+		yield(Candidate("week", seg.start, seg._end, "星期" .. weekday, ""))
 	end
 end
 
@@ -24,9 +23,7 @@ function cn_first(input, env)
 	local typ = env.engine.context.input
 
 	for cand in input:iter() do
-		if cand.text == typ then
-			rest[#rest + 1] = cand
-		elseif i < 2 and cand.preedit == typ then
+		if i < 2 and cand.text ~= typ and cand.preedit == typ then
 			yield(cand)
 			i = i + 1
 		else
@@ -52,20 +49,16 @@ function auto_capitalize(input, env)
 		return
 	end
 
-	local op = 1
-	if typ:find("^%u%u") then
-		op = 2
-	end
-
 	local lower = typ:lower()
+	local uppercase = typ:find("^%u%u")
 	for cand in input:iter() do
 		if lower ~= cand.text:lower() then
 			yield(cand)
-		elseif op == 1 then
-			local text = cand.text:sub(1, 1):upper() .. cand.text:sub(2)
-			yield(Candidate(cand.type, 0, len, text, cand.comment))
-		elseif op == 2 then
+		elseif uppercase then
 			local text = cand.text:upper()
+			yield(Candidate(cand.type, 0, len, text, cand.comment))
+		else
+			local text = cand.text:sub(1, 1):upper() .. cand.text:sub(2)
 			yield(Candidate(cand.type, 0, len, text, cand.comment))
 		end
 	end

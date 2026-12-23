@@ -12,51 +12,7 @@ schema:
   dependencies:
     - easy_en
 
-switches:
-  - name: ascii_mode
-    reset: 0
-    states: [中, A]
-  - name: traditionalization
-    reset: 0
-    states: [简, 繁]
-  - name: full_shape
-    states: [半, 全]
-  - name: emoji_suggestion
-    reset: 1
-    states: ["🈚️️\uFE0E", "🈶️️\uFE0F"]
-
-engine:
-  processors:
-    - ascii_composer
-    - recognizer
-    - key_binder
-    - speller
-    - punctuator
-    - selector
-    - navigator
-    - express_editor
-  segmentors:
-    - ascii_segmentor
-    - matcher
-    - abc_segmentor
-    - punct_segmentor
-    - fallback_segmentor
-  translators:
-    - punct_translator # 转换标点符号
-    - script_translator # 脚本翻译器，用于拼音等基于音节表的输入方案
-    - lua_translator@date_translator # 日期、时间、周
-    - table_translator@custom_phrase # 自定义词组
-    - table_translator@easy_en # 英文输入
-  filters:
-    - simplifier@emoji_suggestion # 文字转 Emoji
-    - simplifier@traditionalize # 简繁转换
-    - lua_filter@cn_first
-    - lua_filter@auto_capitalize
-    - uniquifier
-
 speller:
-  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
-  delimiter: " '"
   algebra:
     - erase/^xx$/
 
@@ -83,15 +39,10 @@ speller:
     - derive/([iu])a(o|ng?)$/a$1$2/ # tain => tian
 
 translator:
-  dictionary: cn_dicts
   prism: luna
   preedit_format: # preedit_format 影响到输入框的显示和“Shift+回车”上屏的字符
     - xform/([nl])v/$1ü/ # 显示为 nü lü
     - xform/([nl])ue/$1üe/ # 显示为 nüe lüe
     - xform/([jqxy])v/$1u/ # 显示为 ju qu xu yu
-  # 以下 3 行用于八股文语法
-  contextual_suggestions: true
-  max_homophones: 7
-  max_homographs: 7
 
 __include: common:/
