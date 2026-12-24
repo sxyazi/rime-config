@@ -29,6 +29,7 @@ switches:
 
 engine:
   processors:
+    - lua_processor@*paired_symbols
     - lua_processor@*wanxiang.user_predict*P
     - ascii_composer
     - recognizer
