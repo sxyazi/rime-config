@@ -24,9 +24,12 @@ switches:
   - name: emoji_suggestion
     reset: 1
     states: ["🈚️️\uFE0E", "🈶️️\uFE0F"]
+  - name: user_predict_reorder
+    reset: 1
 
 engine:
   processors:
+    - lua_processor@*wanxiang.user_predict*P
     - ascii_composer
     - recognizer
     - key_binder
@@ -51,9 +54,8 @@ engine:
   filters:
     - simplifier@emoji_suggestion # 文字转 Emoji
     - simplifier@traditionalize # 简繁转换
-    - lua_filter@*language_preference
     - lua_filter@auto_capitalize
-    - lua_filter@*context_memory
+    - lua_filter@*wanxiang.user_predict*F
     - uniquifier
 
 navigator:
@@ -178,7 +180,6 @@ easy_en:
   dictionary: easy_en
   enable_completion: false # 禁止联想
   enable_sentence: false # 禁止造句
-  enable_user_dict: false # 禁用用户词典
   initial_quality: 1 # 英文候选词的位置，数值越大越靠前
 
 cn_en:
@@ -202,3 +203,6 @@ emoji_suggestion:
   opencc_config: emoji.json
   option_name: emoji_suggestion
   # tips: all
+
+user_predict:
+  enable_fallback_reorder: false
